@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\LibraryApp\Library.BLL\bin\Debug\net10.0\Library.BLL.deps.json
+C:\Users\user\source\repos\LibraryApp\Library.BLL\bin\Debug\net10.0\Library.BLL.dll
+C:\Users\user\source\repos\LibraryApp\Library.BLL\bin\Debug\net10.0\Library.BLL.pdb
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\Library.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\Library.BLL.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\Library.BLL.AssemblyInfo.cs
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\Library.BLL.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\Library.BLL.dll
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\refint\Library.BLL.dll
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\Library.BLL.pdb
+C:\Users\user\source\repos\LibraryApp\Library.BLL\obj\Debug\net10.0\ref\Library.BLL.dll

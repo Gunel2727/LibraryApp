@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\LibraryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79296EF3-AE2E-43B0-B684-495A53A47959}|Library.DAL\\Library.DAL.csproj|c:\\users\\user\\source\\repos\\libraryapp\\library.dal\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79296EF3-AE2E-43B0-B684-495A53A47959}|Library.DAL\\Library.DAL.csproj|solutionrelative:library.dal\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79296EF3-AE2E-43B0-B684-495A53A47959}|Library.DAL\\Library.DAL.csproj|c:\\users\\user\\source\\repos\\libraryapp\\library.dal\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79296EF3-AE2E-43B0-B684-495A53A47959}|Library.DAL\\Library.DAL.csproj|solutionrelative:library.dal\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0093D74-195F-412D-8972-21187753D681}|Library.BLL\\Library.BLL.csproj|c:\\users\\user\\source\\repos\\libraryapp\\library.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0093D74-195F-412D-8972-21187753D681}|Library.BLL\\Library.BLL.csproj|solutionrelative:library.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96330DDB-077E-4312-8D4A-3CE7441781F0}|Library.PL\\Library.PL.csproj|c:\\users\\user\\source\\repos\\libraryapp\\library.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96330DDB-077E-4312-8D4A-3CE7441781F0}|Library.PL\\Library.PL.csproj|solutionrelative:library.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.DAL\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Library.DAL\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.DAL\\Models\\Book.cs",
+              "RelativeToolTip": "Library.DAL\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:48:45.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.DAL\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Library.DAL\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.DAL\\Models\\Author.cs",
+              "RelativeToolTip": "Library.DAL\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:48:28.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "Library.BLL\\Class1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.BLL\\Class1.cs",
+              "RelativeToolTip": "Library.BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:44:27.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.PL\\Program.cs",
+              "RelativeDocumentMoniker": "Library.PL\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\LibraryApp\\Library.PL\\Program.cs",
+              "RelativeToolTip": "Library.PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T19:43:36.789Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

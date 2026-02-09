@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\LibraryApp\Library.PL\bin\Debug\net10.0\Library.PL.exe
+C:\Users\user\source\repos\LibraryApp\Library.PL\bin\Debug\net10.0\Library.PL.deps.json
+C:\Users\user\source\repos\LibraryApp\Library.PL\bin\Debug\net10.0\Library.PL.runtimeconfig.json
+C:\Users\user\source\repos\LibraryApp\Library.PL\bin\Debug\net10.0\Library.PL.dll
+C:\Users\user\source\repos\LibraryApp\Library.PL\bin\Debug\net10.0\Library.PL.pdb
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.AssemblyInfo.cs
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.dll
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\refint\Library.PL.dll
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.pdb
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\Library.PL.genruntimeconfig.cache
+C:\Users\user\source\repos\LibraryApp\Library.PL\obj\Debug\net10.0\ref\Library.PL.dll
